@@ -1,0 +1,12 @@
+{
+  "name": "certificate-generator",
+  "version": "2.0.0",
+  "description": "Design, issue and verify professional certificates with live preview, QR verification, PDF export and bulk generation.",
+  "private": true,
+  "license": "MIT",
+  "keywords": ["certificate", "pdf", "qr-code", "generator", "csv", "bulk"],
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node tests/core.test.js"
+  }
+}
