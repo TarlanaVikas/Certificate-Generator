@@ -127,6 +127,3 @@ Certificate-Generator/
 
 Current versions of Chrome, Edge, Firefox and Safari. Features such as the colour-mixed result borders degrade gracefully on older engines.
 
-## Licence
-
-Released under the [MIT Licence](LICENSE). Bundled third-party components keep their own licences, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
